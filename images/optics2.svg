@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 146" fill="none" stroke="#1463dd" stroke-linejoin="round" stroke-linecap="round">
+  <defs>
+    <linearGradient id="glass" x2="1" y2=".1">
+      <stop stop-color="#e5f6ff"/><stop offset=".3" stop-color="#7fc1ff"/>
+      <stop offset=".47" stop-color="#f5fcff"/><stop offset=".74" stop-color="#a1ceff"/>
+      <stop offset="1" stop-color="#e8fbff"/>
+    </linearGradient>
+    <linearGradient id="edge" x2="0" y2="1">
+      <stop stop-color="#abd6ff"/><stop offset="1" stop-color="#639ffa"/>
+    </linearGradient>
+    <linearGradient id="tool">
+      <stop stop-color="#a6d4ff"/><stop offset=".3" stop-color="#e9f9ff"/>
+      <stop offset=".75" stop-color="#86bfff"/><stop offset="1" stop-color="#4e8dff"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#00cfff"/><stop offset="1" stop-color="#00a6ff" stop-opacity="0"/>
+    </radialGradient>
+    <g id="actuator">
+      <path d="M-3 0V21h6V0" fill="url(#tool)"/>
+      <path d="M-7 21v-9h14v9" fill="url(#tool)"/>
+      <path d="M-7 17H7M-7 14H7M-7 20H7" stroke-width=".7"/>
+    </g>
+  </defs>
+  <path d="M37 121h190l13-7H50Z" fill="url(#glass)"/>
+  <path d="M37 121h190v9H37Z" fill="url(#edge)"/>
+  <path d="M227 121l13-7v9l-13 7Z" fill="#518eff"/>
+  <g fill="url(#tool)">
+    <path d="M43 112h14v9H43ZM67 112h14v9H67ZM91 112h14v9H91ZM115 110h14v11h-14ZM139 108h14v13h-14ZM163 106h14v15h-14ZM187 102h14v19h-14ZM211 98h14v23h-14Z"/>
+  </g>
+  <use href="#actuator" x="50" y="92"/>
+  <use href="#actuator" x="74" y="92"/>
+  <use href="#actuator" x="98" y="91"/>
+  <use href="#actuator" x="122" y="90"/>
+  <use href="#actuator" x="146" y="88"/>
+  <use href="#actuator" x="170" y="86"/>
+  <use href="#actuator" x="194" y="82"/>
+  <use href="#actuator" x="218" y="78"/>
+  <path d="M28 89Q162 90 228 73v7Q163 97 28 96Z" fill="url(#edge)"/>
+  <path d="M28 89Q162 90 228 73l16-9Q178 81 44 80Z" fill="url(#glass)"/>
+  <path d="M228 73l16-9v7l-16 9Z" fill="#518eff"/>
+  <path d="M10 17L224 70.5 280 23 48 86 10 76.5Z" fill="#55bdff" fill-opacity=".15" stroke="none"/>
+  <g stroke="#0971f1" stroke-width="1.15">
+    <path d="M10 76.5L48 86 280 23M10 70.7L70 85.7 280 23M10 64.5L92 85 280 23"/>
+    <path d="M10 58L114 84 280 23M10 51.1L136 82.6 280 23M10 43.7L158 80.7 280 23"/>
+    <path d="M10 35.7L180 78.2 280 23M10 26.9L202 74.9 280 23M10 17L224 70.5 280 23"/>
+  </g>
+  <circle cx="280" cy="23" r="16" stroke="none" fill="url(#glow)"/>
+  <circle cx="280" cy="23" r="3.1" stroke-width="1.5" fill="white"/>
+  <path d="M124 43l-9-2m9 2-6-6m6 6-8 3M267 90v32m-5-26 5-6 5 6m-10 20 5 6 5-6" stroke-width="1.4"/>
+</svg>
